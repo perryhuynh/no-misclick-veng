@@ -7,7 +7,5 @@ commit-msg:
 
 pre-commit:
   commands:
-    test:
-      run: ./gradlew test -q
-    lint:
-      run: mise run lint
+    check:
+      run: ./gradlew check -q
