@@ -9,10 +9,6 @@ shellcheck = "0.12.0"
 description = "Build the plugin"
 run = "./gradlew build"
 
-[tasks.test]
-description = "Run unit tests"
-run = "./gradlew test"
-
 [tasks.runelite]
 description = "Launch RuneLite dev client with the plugin"
 run = "./gradlew run"
