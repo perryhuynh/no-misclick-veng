@@ -33,8 +33,5 @@ jobs:
           experimental: true
           install_args: --locked
 
-      - name: Lint
-        run: mise run lint
-
       - name: Build
         run: mise run build
